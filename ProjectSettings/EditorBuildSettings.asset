@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/TestA.unity
+    guid: 14c20f48faf5f014185074c6df2b4e4e
+  - enabled: 1
+    path: Assets/Scenes/TestB.unity
+    guid: 7b57c123f1a399c49a4e2c6b438f6c4c
+  m_configObjects: {}
